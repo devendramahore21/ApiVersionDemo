@@ -11,6 +11,6 @@ namespace ApiVersionDemo.Controllers.v1
     {
         [HttpGet]
         [MapToApiVersion("1.0")]
-        public IActionResult Get() => Ok("Hello from API version 1.0");
+        public IActionResult Get() => Ok("Hello from API  version 1.0");
     }
 }
